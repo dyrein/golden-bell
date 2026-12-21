@@ -41,10 +41,3 @@
 
 - `index.html` 화면, `app.js` 동작, `engine.js` 글 → 슬라이드 변환
 - `vendor/pptxgen.bundle.js` [PptxGenJS](https://github.com/gitbrent/PptxGenJS) 3.12.0 (MIT, `vendor/pptxgenjs-LICENSE.txt`)
-
-## 확인
-
-```
-node tests/test_engine.js
-NODE_PATH=<jsdom 설치 위치>/node_modules node tests/test_ui.js
-```
