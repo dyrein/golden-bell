@@ -1,10 +1,8 @@
 # 골든벨 슬라이드
 
-[웹으로 열기](https://dyrein.github.io/golden-bell/) · [클로드 아티팩트](https://claude.ai/artifact/AANwPoPKQajJ61CkLqmg7m)
-
 글을 붙여 넣으면 한 줄마다 골든벨 퀴즈 슬라이드가 되는 교실용 웹앱입니다. 설치나 로그인 없이 브라우저에서 바로 씁니다.
 
-- 열기: https://dyrein.github.io/golden-bell/
+- 열기: [데모 페이지 열기](https://dyrein.github.io/golden-bell/) · [클로드 아티팩트(복제용)](https://claude.ai/artifact/AANwPoPKQajJ61CkLqmg7m)
 
 ![만들기 화면](docs/screenshot-1221.png)
 
